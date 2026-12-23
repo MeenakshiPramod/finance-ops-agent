@@ -24,3 +24,4 @@ Python, FastAPI, Pydantic, PostgreSQL with pgvector, LangGraph, Docker, GitHub A
 
 ## Data and security
 All data is synthetic or public. No client data and no code from any employer. Secrets live in a local `.env` file that is never committed.
+"# finance-ops-copilot" 
