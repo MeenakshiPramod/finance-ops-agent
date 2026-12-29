@@ -1,4 +1,4 @@
-# Finance Operations Copilot
+# Finance Operations Agent
 
 An AI assistant that helps accounts-payable analysts resolve invoice exceptions. It finds the relevant finance policy, proposes a cited action, and waits for a human to approve it. Every step is logged in an audit trail.
 
